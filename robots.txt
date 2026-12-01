@@ -3,7 +3,6 @@
 User-agent: *
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
@@ -11,70 +10,60 @@ Disallow: /*.md
 User-agent: GPTBot
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
 User-agent: Claude-Web
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
 User-agent: CCBot
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
 User-agent: YandexAdditional
 Allow: /
 Disallow: /build.mjs
-Disallow: /netlify.toml
 Disallow: /functions/
 Disallow: /*.md
 
