@@ -2,36 +2,80 @@
 # English version of indagor.ru. The Russian original lives at https://indagor.ru.
 User-agent: *
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 # --- AI crawlers: explicitly allowed so the site can be cited by LLMs ---
 User-agent: GPTBot
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 User-agent: CCBot
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 User-agent: YandexAdditional
 Allow: /
+Disallow: /build.mjs
+Disallow: /netlify.toml
+Disallow: /functions/
+Disallow: /*.md
 
 Sitemap: https://indagor.online/sitemap.xml
