@@ -6,7 +6,7 @@ Name: INDAGOR
 Type: digital engineering studio (web development, AI automation, CRM, real estate platforms)
 Language: en
 Contact: https://t.me/INDAGOR_CEO
-Channel: https://t.me/indagor_digital
+LinkedIn: https://www.linkedin.com/in/evgenii-indagor/
 Canonical: https://indagor.online/
 Russian version: https://indagor.ru/
 
