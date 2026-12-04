@@ -5,8 +5,15 @@
   <link>https://indagor.online/blog/</link>
   <description>INDAGOR articles on web development, AI automation, CRM and digital ecosystems for commercial real estate.</description>
   <language>en-US</language>
-  <lastBuildDate>Mon, 23 Nov 2026 18:00:00 +0300</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0000</lastBuildDate>
   <atom:link href="https://indagor.online/rss.xml" rel="self" type="application/rss+xml" />
+  <item>
+   <title>Everyone has the tool. No one has the responsibility</title>
+   <link>https://indagor.online/blog/responsibility-for-the-result/</link>
+   <guid isPermaLink="true">https://indagor.online/blog/responsibility-for-the-result/</guid>
+   <description>Why digital services attracted everyone while accountability went missing — and seven questions that separate an engineer from a promise seller.</description>
+   <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+  </item>
   <item>
    <title>The Shopping Center Wasn't the Problem. Its Digital Infrastructure Was.</title>
    <link>https://indagor.online/blog/klondayk-digital-infrastructure-for-commercial-real-estate/</link>
